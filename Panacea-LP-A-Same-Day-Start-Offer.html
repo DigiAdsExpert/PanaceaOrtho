@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$1,000 New Patient Offer | Panacea Orthodontics, Oak Brook IL</title>
+<meta name="description" content="$750 off braces or Invisalign + an additional $250 off same-day starts at Panacea Orthodontics, Oak Brook. Free consultation.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!--
+  PANACEA ORTHODONTICS · LANDING PAGE A · Same-Day Start Offer · Theme: Calm-Aqua-Blue
+  Handoff notes for Ravi:
+  - OFFER_END (script, bottom) drives every countdown: 31 Jan 2027.
+  - Phone links carry class "js-phone" for DNI / tracking-number swap (brief: no static number).
+  - Both forms post the same fields; map all of them, incl. hidden fields, to SmileHub.
+  - Blocks with class "ph" are photo placeholders (practice to supply photos).
+  - No outbound links apart from tel: and the map.
+-->
+<style>
+:root{
+  --brand:#3aa996; --brand-dk:#1f7f70; --brand-xdk:#0e4a47; --brand-soft:#e4f4f0; --brand-mist:#f3faf8;
+  --ink:#12302f; --muted:#5d7472; --line:#dfeae7; --bg:#ffffff; --bg-alt:#f3faf8;
+  --sun:#ffd57a; --sun-soft:#fff4d6; --coral:#ff8f73;
+  --cta:#1f7f70; --cta-hover:#16695d; --cta-ink:#fff;
+  --r-sm:12px; --r:20px; --r-lg:28px;
+  --shadow:0 24px 50px -24px rgba(14,74,71,.35); --shadow-sm:0 8px 22px -12px rgba(14,74,71,.3);
+  --head:"Bricolage Grotesque",system-ui,sans-serif; --body:"Plus Jakarta Sans",system-ui,sans-serif;
+}
+/* THEME 2 · Sunny Editorial: warm cream, serif display */
+body.sunny{
+  --bg:#fffaf2; --bg-alt:#fbf3e6; --line:#efe3d1; --brand-mist:#fbf3e6;
+  --ink:#1d2b2a; --muted:#6b6a60; --sun:#ffcf6e; --sun-soft:#fff1d2;
+  --cta:#1d2b2a; --cta-hover:#0e4a47;
+  --head:"Fraunces",Georgia,serif;
+}
+
+/* ===== PALETTES ===== */
+/* P1 · Clean Teal & Navy: white, Panacea teal, navy text, soft coral only for the offer */
+body.p1{--brand:#1fa39a;--brand-dk:#11807a;--brand-xdk:#0b2e4a;--brand-soft:#dff3f1;--brand-mist:#f4fafb;
+ --ink:#0b2540;--muted:#5a6b7d;--line:#e3ebf0;--bg:#fff;--bg-alt:#f4f8fa;
+ --sun:#ff7a66;--sun-soft:#fff0ec;--cta:#11807a;--cta-hover:#0c6a65;--cta-shadow:rgba(17,128,122,.55);
+ --glow1:rgba(31,163,154,.14);--glow2:rgba(120,180,230,.16);--ph1:#dcefee;--ph2:#f1f8f8;--ph-ink:#6b9a98;--foot:#0b2540}
+/* P2 · Calm Aqua & Deep Blue: airy aqua tints, deep blue buttons */
+body.p2{--brand:#2bb3b1;--brand-dk:#178f9a;--brand-xdk:#14365c;--brand-soft:#dcf2f4;--brand-mist:#f1f8fb;
+ --ink:#14294a;--muted:#5d6f86;--line:#e1e9f1;--bg:#fff;--bg-alt:#f1f6fa;
+ --sun:#ffb199;--sun-soft:#fff3ee;--cta:#14365c;--cta-hover:#0e2848;--cta-shadow:rgba(20,54,92,.5);
+ --glow1:rgba(43,179,177,.16);--glow2:rgba(105,150,220,.16);--ph1:#dbeef3;--ph2:#f2f8fb;--ph-ink:#6a92a6;--foot:#14294a}
+/* P3 · Soft Teal & Blush: warm, friendly; teal brand, blush accents, teal buttons */
+body.p3{--brand:#2aa597;--brand-dk:#1a8577;--brand-xdk:#174a4a;--brand-soft:#dff2ee;--brand-mist:#fbf7f6;
+ --ink:#1f2f3a;--muted:#6a7179;--line:#eee6e4;--bg:#fff;--bg-alt:#fbf5f3;
+ --sun:#f4a6a0;--sun-soft:#fdeeec;--cta:#1a8577;--cta-hover:#146b60;--cta-shadow:rgba(26,133,119,.5);
+ --glow1:rgba(244,166,160,.22);--glow2:rgba(42,165,151,.14);--ph1:#f3e6e3;--ph2:#fbf6f5;--ph-ink:#a88e8a;--foot:#1f2f3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);color:var(--ink);line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:700;margin-bottom:14px}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.hl{color:var(--brand-dk)}
+body.sunny .hl{font-style:italic;font-weight:500;color:var(--brand-dk)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--brand-dk);background:var(--brand-soft);padding:7px 14px;border-radius:999px;margin-bottom:16px}
+.kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.lead{font-size:18px;color:var(--muted);max-width:640px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+section{padding:96px 0}
+.alt{background:var(--bg-alt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 30px;border-radius:999px;font:800 16px/1 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-cta{background:var(--cta);color:var(--cta-ink);box-shadow:0 14px 28px -14px var(--cta-shadow)}
+.btn-cta:hover{background:var(--cta-hover)}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-line:hover{border-color:var(--brand)}
+.btn-sm{padding:12px 20px;font-size:14px}
+.ph{background:linear-gradient(135deg,var(--ph1),var(--ph2));display:grid;place-items:center;color:var(--ph-ink);font:800 11px/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:12px}
+body.sunny .ph{background:linear-gradient(135deg,#f3e3c9,#fbf1e2);color:#a08c6b}
+.stars{color:#f5b301;letter-spacing:1px}
+
+/* ---------- Header ---------- */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+body.sunny .top{background:rgba(255,250,242,.88)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:800 18px/1.1 var(--body);color:var(--ink);text-decoration:none}
+.logo .mk{width:36px;height:36px;border-radius:11px;background:var(--brand);color:#fff;display:grid;place-items:center}
+.logo .mk svg{width:20px;height:20px}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.top-r{display:flex;align-items:center;gap:20px}
+.top-phone{display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}
+.top-phone .i{width:34px;height:34px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dk);display:grid;place-items:center}
+.top-phone .i svg{width:16px;height:16px}
+.top-phone small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:56px 0 120px;background:
+  radial-gradient(640px 400px at 6% 10%,var(--glow1),transparent 70%),radial-gradient(560px 380px at 94% 90%,var(--glow2),transparent 70%),var(--brand-mist);overflow:hidden}
+body.sunny .hero{background:radial-gradient(640px 420px at 88% 10%,rgba(255,207,110,.35),transparent 70%),radial-gradient(520px 360px at 0% 100%,rgba(58,169,150,.14),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(40px,5.4vw,70px);font-weight:800;margin-bottom:22px}
+body.sunny .hero h1{font-weight:600}
+.hero-sub{font-size:18px;color:var(--muted);max-width:540px;margin-bottom:26px}
+
+/* offer ticket */
+.ticket{position:relative;display:flex;align-items:stretch;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);max-width:560px;margin-bottom:26px}
+.ticket::before,.ticket::after{content:"";position:absolute;left:calc(64% - 11px);width:22px;height:22px;border-radius:50%;background:var(--brand-mist)}
+body.sunny .ticket::before,body.sunny .ticket::after{background:var(--bg)}
+.ticket::before{top:-11px}.ticket::after{bottom:-11px}
+.t-main{flex:0 0 64%;padding:22px 24px;border-right:2px dashed var(--line)}
+.t-main .lbl{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-dk)}
+.t-main .big{font:800 44px/1 var(--head);color:var(--ink);margin:6px 0 4px;letter-spacing:-.03em}
+body.sunny .t-main .big{font-weight:600}
+.t-main .what{font-weight:700}
+.t-plus{flex:1;padding:22px 20px;display:flex;flex-direction:column;justify-content:center;background:var(--sun-soft);border-radius:0 var(--r) var(--r) 0}
+.t-plus .plus{font:800 26px/1 var(--head);color:var(--ink)}
+.t-plus .txt{font-size:14px;font-weight:700;line-height:1.35;margin-top:4px}
+.t-total{position:absolute;top:-14px;right:16px;background:var(--ink);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+
+.timer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+.timer .lbl{font-size:13px;font-weight:700;color:var(--muted)}
+.cd{display:flex;gap:6px}
+.cd div{min-width:58px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 6px;text-align:center}
+.cd b{display:block;font:800 22px/1 var(--body);font-variant-numeric:tabular-nums}
+.cd span{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.proof{display:flex;align-items:center;gap:12px;margin-top:26px}
+.avs{display:flex}
+.avs span{width:36px;height:36px;border-radius:50%;border:2px solid #fff;margin-left:-10px;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff}
+.avs span:first-child{margin-left:0}
+.proof b{font-size:15px}.proof small{display:block;color:var(--muted);font-size:13px}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+
+/* ---------- Multi-step form ---------- */
+.fcard{position:relative;background:#fff;border-radius:var(--r-lg);box-shadow:0 40px 80px -30px rgba(14,74,71,.45);padding:28px;border:1px solid var(--line)}
+.f-doc{display:flex;align-items:center;gap:12px;background:var(--brand-mist);border-radius:16px;padding:10px 12px;margin-bottom:18px}
+.f-doc .ph{width:46px;height:46px;border-radius:50%;padding:0;font-size:8px}
+.f-doc b{font-size:14px;display:block}.f-doc small{font-size:12.5px;color:var(--muted)}
+.fcard h3{font-size:24px;margin-bottom:4px}
+.fcard .sub{font-size:14px;color:var(--muted);margin-bottom:16px}
+.prog{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.prog .bar{flex:1;height:6px;border-radius:9px;background:var(--brand-soft);overflow:hidden}
+.prog .bar i{display:block;height:100%;width:50%;background:var(--brand);border-radius:9px;transition:width .3s}
+.step{display:none}.step.on{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.q{font-size:14px;font-weight:800;margin:0 0 8px;color:var(--ink)}
+.opts{display:grid;gap:8px;margin-bottom:16px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;align-items:center;gap:10px;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;font-size:14.5px;font-weight:700;cursor:pointer;transition:.15s;background:#fff}
+.opt span .ic{width:34px;height:34px;border-radius:10px;background:var(--brand-mist);display:grid;place-items:center;color:var(--brand-dk);flex:none}
+.opt span .ic svg{width:18px;height:18px}
+.opt input:checked+span{border-color:var(--brand);background:var(--brand-mist);box-shadow:0 0 0 3px var(--brand-soft)}
+.opt input:focus-visible+span{outline:2px solid var(--brand-dk)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips .opt span{padding:9px 14px;border-radius:999px;font-size:13.5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fl label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.fl input,.fl select{width:100%;font:500 15px var(--body);padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);appearance:none}
+.fl select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235d7472' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.fl input:focus,.fl select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.fl.err input,.fl.err select{border-color:#d9534f}
+.opts.err span,.chips.err span{border-color:#e7a4a2}
+.f-actions{display:flex;gap:10px;margin-top:16px}
+.f-actions .btn{flex:1}
+.f-back{flex:0 0 auto!important;padding:17px 18px!important}
+.f-note{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+.f-note svg{width:14px;height:14px}
+.thanks{display:none;text-align:center;padding:24px 6px}
+.thanks .tick{width:64px;height:64px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dk);display:grid;place-items:center;margin:0 auto 14px}
+.thanks .tick svg{width:30px;height:30px}
+.fcard.sent form{display:none}.fcard.sent .thanks{display:block}
+
+.f-rating{display:flex;align-items:center;gap:12px;background:var(--brand-mist);border-radius:16px;padding:12px 14px;margin-bottom:16px}
+.f-rating .g{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;font:800 20px var(--body);flex:none;box-shadow:var(--shadow-sm)}
+.f-rating .g span{background:conic-gradient(#ea4335 0 25%,#fbbc05 0 50%,#34a853 0 75%,#4285f4 0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.f-rating b{font:800 18px var(--body);color:var(--ink)}.f-rating small{display:block;font-size:13px;color:var(--muted)}
+/* single-step form grid: 2 per row on desktop */
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 12px;align-items:end}
+.fgrid .fl label{font-size:12.5px;line-height:1.35}
+@media (max-width:640px){.fgrid{grid-template-columns:1fr}}
+/* ---------- Trust bar ---------- */
+.trustbar{position:relative;z-index:3;margin-top:-64px}
+.trustbar .in{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.tb{display:flex;align-items:center;gap:14px;padding:22px 24px}
+.tb+.tb{border-left:1px solid var(--line)}
+.tb .ic{width:46px;height:46px;border-radius:14px;background:var(--brand-mist);color:var(--brand-dk);display:grid;place-items:center;flex:none}
+.tb .ic svg{width:22px;height:22px}
+.tb b{display:block;font-size:17px;font-weight:800}.tb small{color:var(--muted);font-size:13px}
+
+/* ---------- Candidate check ---------- */
+.check .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.concerns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.concern{position:relative}
+.concern input{position:absolute;opacity:0}
+.concern span{display:flex;gap:12px;align-items:center;padding:18px;border-radius:18px;background:#fff;border:1.5px solid var(--line);font-weight:700;cursor:pointer;transition:.15s}
+.concern span::before{content:"";width:22px;height:22px;border-radius:7px;border:2px solid var(--line);flex:none;transition:.15s}
+.concern input:checked+span{border-color:var(--brand);background:var(--brand-mist)}
+.concern input:checked+span::before{background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat;border-color:var(--brand)}
+.check-result{margin-top:18px;padding:18px 20px;border-radius:18px;background:var(--sun-soft);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.check-result p{font-weight:700}
+
+/* ---------- Treatment tabs ---------- */
+.tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px;margin:30px auto 34px;gap:4px}
+.tab{border:0;background:transparent;font:700 15px var(--body);padding:12px 22px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:48px;align-items:center;text-align:left}
+.panel.on{display:grid;animation:fade .3s}
+.panel .ph{height:380px;border-radius:var(--r-lg)}
+.panel ul{list-style:none;margin:18px 0 26px;display:grid;gap:10px}
+.panel li{display:flex;gap:10px;font-weight:600}
+.panel li svg{width:22px;height:22px;color:var(--brand);flex:none}
+.who{display:flex;gap:8px;margin-top:4px}
+.who span{font-size:12.5px;font-weight:800;background:var(--brand-soft);color:var(--brand-dk);padding:5px 12px;border-radius:999px}
+
+/* treatment cards */
+.topts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.topt{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-align:left}
+.topt .ph{height:220px}.topt h3{padding:20px 22px}
+@media (max-width:640px){.topts{grid-template-columns:1fr}}
+/* ---------- Bento: Why Panacea ---------- */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(180px,auto);gap:16px;margin-top:44px;text-align:left}
+.b{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.b .ic{width:44px;height:44px;border-radius:13px;background:var(--brand-mist);color:var(--brand-dk);display:grid;place-items:center;margin-bottom:auto}
+.b .ic svg{width:22px;height:22px}
+.b h3{margin-top:18px}.b p{color:var(--muted);font-size:14.5px;margin-top:4px}
+.b-hero{grid-column:span 2;grid-row:span 2;background:var(--brand-xdk);color:#fff;border:0;padding:0}
+.b-hero .ph{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,var(--brand-xdk)),linear-gradient(135deg,var(--brand),var(--brand-dk));color:rgba(255,255,255,.7);align-items:start;padding-top:40px}
+.b-hero .txt{position:relative;padding:30px}
+.b-hero h3{color:#fff;font-size:28px}.b-hero p{color:rgba(255,255,255,.85);font-size:15.5px}
+.b-wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:18px;justify-content:flex-start}.b-wide .ic{margin:0}.b-wide h3{margin:0}.b-wide p{margin-left:auto;max-width:380px}
+.b-sun{background:var(--sun-soft);border-color:transparent}
+
+
+/* ---------- Offer receipt + affordability ---------- */
+.afford .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.receipt{background:#fff;border-radius:var(--r-lg);padding:30px;box-shadow:var(--shadow);position:relative}
+.receipt::after{display:none;content:"";position:absolute;left:0;right:0;bottom:-12px;height:24px;background:radial-gradient(circle at 12px 0,transparent 11px,#fff 12px) -12px 0/24px 24px repeat-x}
+.rc-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-weight:800}
+.rc-h small{font-weight:700;color:var(--muted);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.rc-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px dashed var(--line);font-weight:600}
+.rc-row b{font-weight:800;white-space:nowrap}
+.rc-row.inc b{color:var(--brand-dk)}
+.rc-total{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding:16px 18px;border-radius:14px;background:var(--ink);color:#fff;font-weight:800}
+.rc-total b{font:800 28px/1 var(--head)}
+.rc-fine{font-size:12px;color:var(--muted);margin-top:12px}
+.afford-list{display:grid;gap:14px;margin:26px 0 30px}
+.al{display:flex;gap:14px;align-items:flex-start}
+.al .ic{width:44px;height:44px;border-radius:13px;background:#fff;border:1px solid var(--line);color:var(--brand-dk);display:grid;place-items:center;flex:none}
+.al .ic svg{width:20px;height:20px}
+.al b{display:block}.al small{color:var(--muted);font-size:14px}
+
+/* ---------- Journey ---------- */
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;text-align:left;position:relative}
+.journey::before{content:"";position:absolute;top:30px;left:8%;right:8%;height:2px;background:repeating-linear-gradient(90deg,var(--brand) 0 8px,transparent 8px 16px);z-index:0}
+.j{position:relative;z-index:1;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.j .n{width:60px;height:60px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font:800 22px var(--head);margin:-54px 0 16px;border:6px solid var(--bg)}
+body.sunny .j .n{border-color:var(--bg)}
+.j p{color:var(--muted);font-size:15px;margin-top:6px}
+.j .tag{display:inline-block;margin-top:12px;font-size:12px;font-weight:800;background:var(--sun-soft);padding:5px 10px;border-radius:999px}
+
+/* ---------- Reviews ---------- */
+.rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.gscore{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 20px;box-shadow:var(--shadow-sm)}
+.gscore .g{font:800 22px var(--body);background:conic-gradient(#ea4335 0 25%,#fbbc05 0 50%,#34a853 0 75%,#4285f4 0);-webkit-background-clip:text;color:transparent}
+.gscore b{font:800 30px/1 var(--head)}
+.gscore small{display:block;color:var(--muted);font-size:13px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 18px;scrollbar-width:thin}
+.rv{flex:0 0 360px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.rv .q-ic{font:700 54px/0.6 var(--head);color:var(--brand);height:24px}
+.rv p{margin:10px 0 20px;flex:1;font-size:15.5px}
+.rv .who2{display:flex;align-items:center;gap:10px;font-size:14px}
+.rv .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}
+.rv small{display:block;color:var(--muted);font-size:12.5px}
+.rail-nav{display:flex;gap:8px}
+.rail-nav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center}
+.rail-nav svg{width:18px;height:18px}
+.topics{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.topics span{font-size:13px;font-weight:700;background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+.topics span em{font-style:normal;color:var(--brand-dk);margin-left:4px}
+
+/* ---------- Doctor ---------- */
+.doc .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.doc-photo{position:relative}
+.doc-photo .ph{height:520px;border-radius:240px 240px var(--r-lg) var(--r-lg)}
+.float{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow-sm);font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:10px}
+.float .ic{width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dk);display:grid;place-items:center}
+.float .ic svg{width:18px;height:18px}
+.float small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.f1{left:-18px;bottom:70px}.f2{right:-14px;top:80px}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 30px}
+.cred{background:var(--bg-alt);border-radius:16px;padding:16px}
+.cred b{display:block;font:800 26px/1.1 var(--head);color:var(--brand-dk)}
+.cred small{font-size:13.5px;color:var(--muted);font-weight:600}
+
+/* ---------- Community ---------- */
+.comm{background:var(--brand-xdk);color:#fff;border-radius:var(--r-lg);padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.comm h2{color:#fff}.comm .lead{color:rgba(255,255,255,.82)}
+.orbit{position:relative;aspect-ratio:1;max-width:440px;margin:0 auto;width:100%}
+.orbit .ring{position:absolute;inset:0;border:1.5px dashed rgba(255,255,255,.25);border-radius:50%}
+.orbit .ring.r2{inset:22%}
+.orbit .core{position:absolute;inset:38%;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;text-align:center;font-weight:800;font-size:14px;line-height:1.2;box-shadow:0 0 0 12px rgba(255,255,255,.12)}
+.orbit .town{position:absolute;transform:translate(-50%,-50%);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
+
+/* ---------- FAQ ---------- */
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:800;font-size:16.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:28px;height:28px;flex:none;border-radius:50%;background:var(--brand-mist) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f7f70' stroke-width='2.5'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);margin-top:10px}
+
+/* ---------- Final ---------- */
+.final{background:radial-gradient(700px 400px at 100% 0%,var(--glow1),transparent 70%),var(--brand-mist)}
+body.sunny .final{background:radial-gradient(700px 400px at 100% 0%,rgba(255,207,110,.35),transparent 70%),var(--bg-alt)}
+.final .wrap{display:grid;grid-template-columns:1fr .9fr;gap:56px;align-items:center}
+.final h2{font-size:clamp(34px,4.4vw,56px)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--foot);color:rgba(255,255,255,.7);padding:60px 0 120px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:40px}
+footer h4{color:#fff;font:800 15px var(--body);margin-bottom:12px}
+footer a{color:#fff;font-weight:700;text-decoration:none}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
+.map{border:0;width:100%;height:230px;border-radius:16px}
+.disc{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:12.5px}
+
+/* ---------- Sticky mobile bar ---------- */
+.mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 40px -10px rgba(0,0,0,.25);padding:8px;gap:8px;align-items:center}
+.mbar .btn{padding:14px 12px;font-size:15px}
+.mbar .call{flex:0 0 52px;height:52px;padding:0;border-radius:16px;background:var(--brand-soft);color:var(--brand-dk)}
+.mbar .claim{flex:1;border-radius:16px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .hero .wrap,.check .wrap,.afford .wrap,.doc .wrap,.final .wrap,.faq-wrap,.comm{grid-template-columns:1fr}
+  .trustbar .in{grid-template-columns:1fr 1fr}.tb:nth-child(3){border-left:0}.tb:nth-child(n+3){border-top:1px solid var(--line)}
+  .bento{grid-template-columns:1fr 1fr}.b-hero{grid-column:span 2;grid-row:span 1;min-height:320px}
+  .panel{grid-template-columns:1fr}.panel .ph{height:260px}
+  .doc-photo .ph{height:420px}
+  .comm{padding:40px 28px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .top-phone .t,.top .btn{display:none}
+  .hero{padding:32px 0 96px}
+  .ticket{flex-direction:column}.t-main{border-right:0;border-bottom:2px dashed var(--line)}.t-plus{border-radius:0 0 var(--r) var(--r)}
+  .ticket::before,.ticket::after{display:none}
+  .t-main .big{font-size:38px}
+  .trustbar .in{grid-template-columns:1fr 1fr}.tb{padding:16px;gap:10px}.tb .ic{width:38px;height:38px}
+  .concerns,.grid2,.creds{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}.b-hero,.b-wide{grid-column:span 1}.b-wide{flex-direction:column;align-items:flex-start}.b-wide p{margin-left:0}
+  .journey{grid-template-columns:1fr;gap:36px}.journey::before{display:none}
+  .rv{flex-basis:86%}
+  .tabs{display:flex;overflow-x:auto}.tab{padding:10px 14px;font-size:14px;white-space:nowrap}
+  .f1{left:8px}.f2{right:8px}
+  footer .wrap{grid-template-columns:1fr}
+  .mbar{display:flex}
+  .fcard{padding:22px}
+}
+
+/* mobile: keep the countdown above the fold (brief) */
+@media (max-width:640px){
+  .hero{padding-top:22px}
+  .hero .wrap>div:first-child{display:flex;flex-direction:column;align-items:flex-start}
+  .hero .kicker{order:1;margin-bottom:12px}.hero h1{order:2;font-size:36px;margin-bottom:14px}
+  .hero .ticket{order:3;margin-bottom:16px;width:100%}.hero .timer{order:4;margin-bottom:18px}
+  .hero .hero-ctas{order:5}.hero .hero-sub{order:6;margin:18px 0 0;font-size:16px}.hero .proof{order:7}.hero .fine{order:8}
+  .t-main{padding:16px 18px}.t-plus{padding:14px 18px}.t-main .big{font-size:32px}
+}
+</style>
+</head>
+<body class="p2">
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .5 3 1 6.5 2.8 6.5 1.7 0 1.6-4.5 4.2-4.5s2.5 4.5 4.2 4.5c1.8 0 2.3-3.5 2.8-6.5.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></span><span>Panacea Orthodontics<small>Oak Brook, IL</small></span></div>
+    <!-- swap .logo for the practice logo file -->
+    <div class="top-r">
+      <a class="top-phone js-phone" href="tel:+16308285080"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="t"><span class="js-phone-text">(630) 828-5080</span></span></a>
+      <a class="btn btn-cta btn-sm" href="#form-top">Claim Your Offer</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO: headline · offer · countdown · form · click-to-call ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker"><span class="dot"></span>New patients · Oak Brook, IL</span>
+      <h1>Start Your New Year Off With A <span class="hl">Smile</span></h1>
+      <p class="hero-sub">Braces and Invisalign® for children and adults, from a board-certified orthodontist.</p>
+
+      <div class="ticket">
+        <span class="t-total">$1,000 value</span>
+        <div class="t-main"><div class="lbl">New patients</div><div class="big">$750 OFF</div><div class="what">Braces or Invisalign®</div></div>
+        <div class="t-plus"><div class="plus">+$250 off</div><div class="txt">additional, for same-day starts</div></div>
+      </div>
+
+      <div class="timer"><span class="lbl">Offer ends in</span><div class="cd"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div>
+
+      <div class="hero-ctas">
+        <a class="btn btn-cta" href="#form-top">Claim Your Offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-line js-phone" href="tel:+16308285080"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="js-phone-text">(630) 828-5080</span></a>
+      </div>
+      <p class="fine">New patients only. Limited-time offer.</p>
+    </div>
+
+    <div class="fcard" id="form-top"><form class="lead" novalidate>
+      <div class="f-rating"><span class="g"><span>G</span></span><div><b>5.0</b> <span class="stars">★★★★★</span><small>103 Google reviews</small></div></div>
+      <h3>Claim Your Offer</h3>
+      <div class="fgrid">
+        <div class="fl"><label for="fn-top">First Name</label><input id="fn-top" name="first_name" autocomplete="given-name"></div>
+        <div class="fl"><label for="ln-top">Last Name</label><input id="ln-top" name="last_name" autocomplete="family-name"></div>
+        <div class="fl"><label for="ph-top">Phone</label><input id="ph-top" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="fl"><label for="em-top">Email</label><input id="em-top" name="email" type="email" autocomplete="email"></div>
+        <div class="fl"><label for="sv-top">What service are you interested in?</label><select id="sv-top" name="service"><option value="">Select</option><option>Braces</option><option>Invisalign</option></select></div>
+        <div class="fl"><label for="st-top">How soon are you looking to start treatment?</label><input id="st-top" name="start_timeline"></div>
+        <div class="fl"><label for="dy-top">What day of the week is best to schedule an appointment?</label><select id="dy-top" name="best_day"><option value="">Select a day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday (by appointment)</option></select></div>
+        <div class="fl"><label for="tm-top">What is the best time for us to reach you?</label><input id="tm-top" name="best_time"></div>
+      </div>
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="gclid"><input type="hidden" name="fbclid"><input type="hidden" name="landing_page_name">
+      <button type="submit" class="btn btn-cta" style="width:100%;margin-top:18px">Claim Your Offer</button>
+      <p class="f-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>New patients only. Limited-time offer.</p>
+    </form>
+    <div class="thanks"><div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Thank you!</h3><p class="sub" style="margin-top:8px">We've received your request.</p></div></div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAR ============ -->
+<div class="trustbar"><div class="wrap"><div class="in">
+  <div class="tb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg></span><span><b>5.0 on Google</b><small>103 reviews</small></span></div>
+  <div class="tb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg></span><span><b>Board Certified</b><small>Orthodontist</small></span></div>
+  <div class="tb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span><span><b>Free</b><small>Consultations</small></span></div>
+  <div class="tb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span><b>Interest-free</b><small>Payment plans</small></span></div>
+</div></div></div>
+
+<!-- ============ TREATMENT OPTIONS (brief) ============ -->
+<section class="alt">
+  <div class="wrap center">
+        <h2>Treatment Options</h2>
+    <div class="topts">
+      <div class="topt"><div class="ph">Photo · Braces</div><h3>Braces</h3></div>
+      <div class="topt"><div class="ph">Photo · Invisalign®</div><h3>Invisalign®</h3></div>
+      <div class="topt"><div class="ph">Photo · Clear Braces</div><h3>Clear Braces</h3></div>
+    </div>
+    <div style="margin-top:34px"><a class="btn btn-cta" href="#form-top">Book Your Free Consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ WHY PANACEA (bento, brief list) ============ -->
+<section>
+  <div class="wrap center">
+        <h2>Why <span class="hl">Panacea</span></h2>
+    <div class="bento">
+      <div class="b b-hero"><div class="ph">Photo · Dr. Hala Taha</div><div class="txt"><h3>Board Certified Orthodontist</h3><p>Dr. Hala Taha</p></div></div>
+      <div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><h3>Convenient location, modern office</h3></div>
+      <div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span><h3>State-of-the-art technology</h3></div>
+      <div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V3h14v18"/><circle cx="15" cy="12" r="1"/></svg></span><h3>Private treatment rooms</h3></div>
+      <div class="b b-sun"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></span><h3>Friendly team</h3></div>
+      <div class="b b-wide"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><h3>Braces and Invisalign® for children and adults</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AFFORDABILITY + OFFER RECEIPT ============ -->
+<section class="alt afford">
+  <div class="wrap">
+    <div>
+            <h2><span class="hl">Affordability</span></h2>
+      <div class="afford-list">
+        <div class="al"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span><span><b>Free consultations</b></span></div>
+        <div class="al"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>In-network with most insurance companies</b></span></div>
+        <div class="al"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span><b>Interest-free payment plans</b></span></div>
+        <div class="al"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1"/></svg></span><span><b>Pay-in-full discounts available</b></span></div>
+      </div>
+      <a class="btn btn-cta" href="#form-top">Claim Your Offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="receipt">
+      <div class="rc-h"><span>Your new patient offer</span></div>
+      <div class="rc-row"><span>Braces or Invisalign®</span><b>– $750</b></div>
+      <div class="rc-row"><span>Same-day start</span><b>– $250</b></div>
+      <div class="rc-total"><span>Total value</span><b>$1,000</b></div>
+      <p class="rc-fine">New patients only. Limited-time offer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS (real Google reviews, use with permission) ============ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="rev-head">
+      <div><h2 style="margin:0">Reviews</h2></div>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+        <div class="gscore"><span class="g">G</span><div><b>5.0</b> <span class="stars">★★★★★</span><small>103 Google reviews</small></div></div>
+        <div class="rail-nav"><button class="js-prev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="js-next" aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      </div>
+    </div>
+    <div class="rail js-rail"><article class="rv"><span class="stars">★★★★★</span><div class="q-ic">“</div><p>I would highly recommend Dr. Taha. I brought my son in for braces and she has been informative about the process. She is very pleasant and her office staff are easy to work with. They always respond to my phone calls in a timely manner…</p><div class="who2"><span class="av" style="background:#3aa996">E</span><div><b>Erika Coronado</b><small>Google review</small></div></div></article><article class="rv"><span class="stars">★★★★★</span><div class="q-ic">“</div><p>Dr. Taha is one of the best! She managed my Invisalign case and was always so patient and attentive. It was nice having a provider who cared about my journey…</p><div class="who2"><span class="av" style="background:#f2a65a">O</span><div><b>Obi Nnebedum</b><small>Google review</small></div></div></article><article class="rv"><span class="stars">★★★★★</span><div class="q-ic">“</div><p>We could not be more happy with Dr Taha and her staff. She did a great job with my son&#x27;s braces. She and her team are exceptionally kind and great at what they do! Our 3+ year journey with her could not have been smoother…</p><div class="who2"><span class="av" style="background:#6c8fd6">S</span><div><b>Sofia Alam</b><small>Google review</small></div></div></article><article class="rv"><span class="stars">★★★★★</span><div class="q-ic">“</div><p>Dr. Taha and her team provide excellent service! I&#x27;m very happy with how my Invisalign treatment went. It was always a pleasure to go to the office for my appointments and I would highly recommend Panacea Orthodontics to anyone.</p><div class="who2"><span class="av" style="background:#e07a8b">S</span><div><b>Samantha Eskandar</b><small>Google review</small></div></div></article><article class="rv"><span class="stars">★★★★★</span><div class="q-ic">“</div><p>Dr Taha and her staff have been amazing throughout the last few years. My daughter just got her braces off. It was as painless as possible, everyone is always friendly, kind, and accommodating when needed…</p><div class="who2"><span class="av" style="background:#8a7fd1">S</span><div><b>Sabah Memon</b><small>Google review</small></div></div></article><article class="rv"><span class="stars">★★★★★</span><div class="q-ic">“</div><p>…Everything was explained in detail and the doctor is very patient with everybody, which helped for my son&#x27;s anxiety. I really appreciate all staff, as they also made it perfect experience for my family.</p><div class="who2"><span class="av" style="background:#4f9fc4">O</span><div><b>Olya Dimitrova</b><small>Google review</small></div></div></article></div>
+  </div>
+</section>
+
+<!-- ============ COMMUNITY ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="comm">
+      <div>
+        
+        <h2>Community</h2>
+        <p class="lead">Local, community-focused care for Oak Brook and surrounding families.</p>
+        <div style="margin-top:26px"><a class="btn" style="background:#fff;color:var(--brand-xdk)" href="#form-top">Claim Your Offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="orbit" aria-label="Communities served">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="core">Oak Brook</div>
+        <span class="town" style="left:50.0%;top:4.0%">Oakbrook Terrace</span><span class="town" style="left:68.2%;top:24.9%">Hinsdale</span><span class="town" style="left:93.7%;top:35.8%">Elmhurst</span><span class="town" style="left:79.5%;top:59.6%">Lombard</span><span class="town" style="left:77.0%;top:87.2%">Villa Park</span><span class="town" style="left:50.0%;top:81.0%">Westmont</span><span class="town" style="left:23.0%;top:87.2%">Clarendon Hills</span><span class="town" style="left:20.5%;top:59.6%">Downers Grove</span><span class="town" style="left:6.3%;top:35.8%">Darien</span><span class="town" style="left:31.8%;top:24.9%">Bloomingdale</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA + SECOND FORM ============ -->
+<section class="final">
+  <div class="wrap">
+    <div>
+      <h2>Claim Your Offer</h2>
+      <p class="lead" style="margin-bottom:24px">$750 off braces or Invisalign, plus an additional $250 off for same-day starts ($1,000 value).</p>
+      <div class="timer"><span class="lbl">Offer ends in</span><div class="cd"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div>
+      <a class="btn btn-line js-phone" href="tel:+16308285080"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="js-phone-text">(630) 828-5080</span></a>
+      <p class="fine">New patients only. Limited-time offer.</p>
+    </div>
+    <div class="fcard" id="form-bottom"><form class="lead" novalidate>
+      <div class="f-rating"><span class="g"><span>G</span></span><div><b>5.0</b> <span class="stars">★★★★★</span><small>103 Google reviews</small></div></div>
+      <h3>Book Your Free Consultation</h3>
+      <div class="fgrid">
+        <div class="fl"><label for="fn-bottom">First Name</label><input id="fn-bottom" name="first_name" autocomplete="given-name"></div>
+        <div class="fl"><label for="ln-bottom">Last Name</label><input id="ln-bottom" name="last_name" autocomplete="family-name"></div>
+        <div class="fl"><label for="ph-bottom">Phone</label><input id="ph-bottom" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="fl"><label for="em-bottom">Email</label><input id="em-bottom" name="email" type="email" autocomplete="email"></div>
+        <div class="fl"><label for="sv-bottom">What service are you interested in?</label><select id="sv-bottom" name="service"><option value="">Select</option><option>Braces</option><option>Invisalign</option></select></div>
+        <div class="fl"><label for="st-bottom">How soon are you looking to start treatment?</label><input id="st-bottom" name="start_timeline"></div>
+        <div class="fl"><label for="dy-bottom">What day of the week is best to schedule an appointment?</label><select id="dy-bottom" name="best_day"><option value="">Select a day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday (by appointment)</option></select></div>
+        <div class="fl"><label for="tm-bottom">What is the best time for us to reach you?</label><input id="tm-bottom" name="best_time"></div>
+      </div>
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="gclid"><input type="hidden" name="fbclid"><input type="hidden" name="landing_page_name">
+      <button type="submit" class="btn btn-cta" style="width:100%;margin-top:18px">Claim Your Offer</button>
+      <p class="f-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>New patients only. Limited-time offer.</p>
+    </form>
+    <div class="thanks"><div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Thank you!</h3><p class="sub" style="margin-top:8px">We've received your request.</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>Panacea Orthodontics</h4><p>1919 Midwest Rd, Suite 201<br>Oak Brook, IL 60523</p><p style="margin-top:12px"><a class="js-phone" href="tel:+16308285080"><span class="js-phone-text">(630) 828-5080</span></a></p></div>
+        <div><iframe class="map" title="Map to Panacea Orthodontics" loading="lazy" src="https://maps.google.com/maps?q=Panacea%20Orthodontics%2C%201919%20Midwest%20Rd%20Ste%20201%2C%20Oak%20Brook%2C%20IL%2060523&z=14&output=embed"></iframe></div>
+    <p class="disc"><strong>Offer disclaimer:</strong> $750 off braces or Invisalign, plus an additional $250 off for same-day starts ($1,000 value). New patients only. Limited-time offer.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn call js-phone" href="tel:+16308285080" aria-label="Call Panacea Orthodontics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="btn btn-cta claim" href="#form-top">Claim Your Offer</a>
+</div>
+
+<script>
+/* ===== CONFIG ===== */
+var OFFER_END = "2027-01-31T23:59:59-06:00";  // Offer ends 31 Jan 2027, 11:59 pm Central Time
+var LANDING_PAGE_NAME = "A";         // brief: landing page name (A or B)
+
+/* Countdown */
+(function(){var end=new Date(OFFER_END).getTime();function p(n){return(n<10?"0":"")+n}
+function t(){var x=Math.max(0,end-Date.now()),v={d:Math.floor(x/864e5),h:Math.floor(x%864e5/36e5),m:Math.floor(x%36e5/6e4),s:Math.floor(x%6e4/1e3)};
+document.querySelectorAll(".cd").forEach(function(c){for(var k in v)c.querySelector("[data-"+k+"]").textContent=p(v[k])})}t();setInterval(t,1000)})();
+
+/* Hidden fields: UTMs, gclid, fbclid, landing page name */
+(function(){var q=new URLSearchParams(location.search),K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"];
+K.forEach(function(k){try{if(q.get(k))sessionStorage.setItem(k,q.get(k))}catch(e){}});
+document.querySelectorAll("form.lead").forEach(function(f){K.forEach(function(k){var v=q.get(k);if(!v){try{v=sessionStorage.getItem(k)}catch(e){}}f.elements[k].value=v||""});f.elements.landing_page_name.value=LANDING_PAGE_NAME})})();
+
+/* Form: validate, then submit */
+document.querySelectorAll("form.lead").forEach(function(f){
+  f.addEventListener("input",function(e){var w=e.target.closest(".fl");if(w)w.classList.remove("err")});
+  f.addEventListener("submit",function(e){e.preventDefault();var ok=true,first=null;
+    f.querySelectorAll(".fl").forEach(function(w){var el=w.querySelector("input,select");
+      var bad=!el.value.trim()||(el.type==="email"&&!/^\S+@\S+\.\S+$/.test(el.value))||(el.type==="tel"&&el.value.replace(/\D/g,"").length<10);
+      w.classList.toggle("err",bad);if(bad){ok=false;if(!first)first=el}});
+    if(!ok){first.focus();return}
+    // TODO (dev): post to SmileHub, then fire Google Ads + Meta conversions / thank-you page
+    f.closest(".fcard").classList.add("sent")});
+});
+
+/* Review rail */
+(function(){var r=document.querySelector(".js-rail");document.querySelector(".js-next").onclick=function(){r.scrollBy({left:380,behavior:"smooth"})};document.querySelector(".js-prev").onclick=function(){r.scrollBy({left:-380,behavior:"smooth"})}})();
+</script>
+</body>
+</html>
